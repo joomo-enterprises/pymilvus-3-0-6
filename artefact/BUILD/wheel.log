@@ -1,0 +1,33 @@
+workdir: /home/sardius/.hermes/cache/scratch/pymilvus-wheel2
+fetching 3.0.6 source at 89eb3cd11a3fa2ce9c0319c8b5fe64204f0e86be
+patching file pymilvus/__init__.py
+reverted __init__.py sha256: 57e47daebc380687b0c4c2d2878b84014d3c08d41e31f7b838282bfbfa4e319d
+match: OK (parent commit 57e47daebc380687b0c4c2d2878b84014d3c08d41e31f7b838282bfbfa4e319d)
+creating venv
+installing build backend
+building wheel (version forced to 3.0.6: no .git in the tarball)
+Processing ./.
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Getting requirements to build wheel: started
+  Getting requirements to build wheel: finished with status 'done'
+  Preparing metadata (pyproject.toml): started
+  Preparing metadata (pyproject.toml): finished with status 'done'
+Building wheels for collected packages: pymilvus
+  Building wheel for pymilvus (pyproject.toml): started
+  Building wheel for pymilvus (pyproject.toml): finished with status 'done'
+  Created wheel for pymilvus: filename=pymilvus-3.0.6-py3-none-any.whl size=467683 sha256=8b9c3b3b38eecc473da08cb6a22220152f795149e5642f3ef802353070b29532
+  Stored in directory: /home/sardius/.hermes/cache/scratch/pip-ephem-wheel-cache-a743l0zm/wheels/a2/dd/93/ee775da760e4d2befb0c31d5fd7ddc5ff81cb722ab218b31ae
+Successfully built pymilvus
+wheel: dist/pymilvus-3.0.6-py3-none-any.whl (467683 bytes)
+wheel __init__.py sha256: 57e47daebc380687b0c4c2d2878b84014d3c08d41e31f7b838282bfbfa4e319d
+installing wheel plus runtime dependencies
+import check (from a neutral cwd)
+path: /home/sardius/.hermes/cache/scratch/pymilvus-wheel2/venv/lib/python3.12/site-packages/pymilvus/__init__.py
+version: 3.0.6
+malicious URL present: False
+reference: public 3.0.5 wheel
+3.0.5 __init__.py sha256: da39e8c4be7cf674b7566ff5886ea83902edcefda1064a2f360bf6c5a99f1d99
+identical to parent: no
+The two differ: 3.0.5 predates the parent commit. The revert removes the
+malicious change; it does not reconstruct the 3.0.5 release. Pin 3.0.5.

@@ -1,0 +1,28 @@
+scan-pymilvus.sh — fixture transcript 2026-12-26
+
+== affected fixture (pymilvus==3.0.6) ==
+PyMilvus compromise scan — 3.0.6 / 3.1.0rc122
+
+manifests:
+  /home/sardius/.hermes/cache/scratch/pyfix2/app/requirements.txt
+      2:pymilvus==3.0.6
+
+installed metadata (dist-info):
+  /home/sardius/.hermes/cache/scratch/pyfix2/app/pymilvus-3.0.6.dist-info
+
+Remediation: pin pymilvus==3.0.5, rebuild environments from clean caches,
+rotate cloud/SCM/AI-tool credentials reachable from affected processes.
+rc=1
+
+== clean fixture (pymilvus==3.0.5) ==
+PyMilvus compromise scan — 3.0.6 / 3.1.0rc122
+
+manifests:
+  no affected pins in 1 manifest(s)
+
+installed metadata (dist-info):
+  none found
+
+Remediation: pin pymilvus==3.0.5, rebuild environments from clean caches,
+rotate cloud/SCM/AI-tool credentials reachable from affected processes.
+rc=0

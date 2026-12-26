@@ -1,0 +1,11 @@
+workdir: /home/sardius/.hermes/cache/scratch/pymilvus-build2
+fetching 3.0.6 source at 89eb3cd11a3fa2ce9c0319c8b5fe64204f0e86be
+applying revert
+patching file pymilvus/__init__.py
+sha256 : 57e47daebc380687b0c4c2d2878b84014d3c08d41e31f7b838282bfbfa4e319d
+match  : OK — identical to the parent commit's __init__.py
+syntax :
+  py_compile OK
+
+This restores the parent commit exactly. It is NOT the 3.0.5 release file:
+3.0.5 predates that parent by 25 diff lines. Production pins pymilvus==3.0.5.
